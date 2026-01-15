@@ -1,0 +1,25 @@
+services:
+  docker-server:
+    image: node:22
+    build: .
+    ports:
+      - '3000:3000'
+    volumes:
+      - .:/src
+    command: npm run start
+    working_dir: /src
+    depends_on:
+      - docker-postgres
+
+  docker-postgres:
+    image: postgres:15
+    restart: always
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: 1
+      POSTGRES_DB: testdb
+    volumes:
+      - ./db/init.sql:/docker-entrypoint-initdb.d/init.sql
+
+volumes:
+  pgdata:

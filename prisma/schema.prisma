@@ -1,0 +1,30 @@
+// // uncomment and run 'npm run generate:dbml' to update dbml diagram data
+// generator dbml {
+//   provider = "prisma-dbml-generator"
+// }
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id          Int      @id @default(autoincrement())
+  language    Language
+  username    String   @unique
+  password    String
+  lastLoginAt DateTime @default(now())
+
+  @@map("user")
+}
+
+enum Language {
+  english
+  russian
+  ukraine
+  deutsch
+}

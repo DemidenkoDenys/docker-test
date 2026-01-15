@@ -1,0 +1,110 @@
+.swagger-ui .model-box {
+    width: 100%;
+}
+
+.swagger-ui .prop-enum {
+    display: flex !important;
+    align-items: center;
+}
+
+.swagger-ui .prop-enum br {
+    display: none;
+}
+
+.swagger-ui .model-toggle {
+    top: 0 !important;
+}
+
+.swagger-ui button.model-box-control {
+    display: inline-flex !important;
+    align-items: center !important;
+    vertical-align: bottom !important;
+}
+
+.swagger-ui td {
+    padding-top: 5px !important;
+    padding-bottom: 5px !important;
+    border-bottom: 1px solid white;
+    vertical-align: middle !important;
+}
+
+.swagger-ui tr:not(.response):last-child td {
+    border: none !important;
+}
+
+div.swagger-ui .opblock .opblock-summary {
+    position: relative;
+}
+
+div.swagger-ui .opblock .opblock-summary .view-line-link.copy-to-clipboard {
+    width: 26px;
+    position: absolute;
+    right: -35px;
+    top: 6px;
+    background: none;
+}
+
+div.swagger-ui .opblock .opblock-summary .view-line-link.copy-to-clipboard:hover svg {
+    stroke: grey;
+}
+
+div.swagger-ui .opblock .opblock-summary .view-line-link.copy-to-clipboard svg {
+    stroke: lightgrey;
+    fill: white;
+}
+
+div.swagger-ui .opblock .opblock-summary .authorization__btn {
+    position: absolute;
+    left: -40px;
+}
+
+div.swagger-ui .opblock .opblock-summary-description {
+    flex: 0 1 auto;
+    margin-left: auto;
+    margin-right: 16px;
+}
+
+.swagger-ui .opblock-summary-control:focus {
+    outline: 0 !important;
+}
+
+.swagger-ui .opblock-tag {
+    text-transform: capitalize !important;
+}
+
+.swagger-ui .opblock-tag a {
+    width: 100%;
+    text-align: center;
+}
+
+.swagger-ui .renderedMarkdown,
+.swagger-ui .opblock-summary-description,
+.swagger-ui .opblock-title_normal p,
+.swagger-ui .opblock-description-wrapper p,
+.swagger-ui .opblock-external-docs-wrapper p {
+    color: teal !important;
+}
+
+.swagger-ui h3.opblock-tag {
+    padding-right: 0 !important;
+}
+
+.swagger-ui button[aria-expanded="false"] svg {
+    transform: rotate(-90deg) !important;
+}
+
+.swagger-ui button[aria-expanded="true"] svg {
+    transform: rotate(180deg) !important;
+}
+
+.swagger-ui pre {
+    max-height: 10000px !important;
+}
+
+.swagger-ui .inner-object .model .description td:first-child {
+    visibility: hidden;
+}
+
+.hljs-attr {
+    color: cadetblue;
+}

@@ -1,0 +1,17 @@
+//// ------------------------------------------------------
+//// THIS FILE WAS AUTOMATICALLY GENERATED (DO NOT MODIFY)
+//// ------------------------------------------------------
+
+Table user {
+  id Int [pk, increment]
+  username String [unique, not null]
+  password String [not null]
+  lastLoginAt DateTime [default: `now()`, not null]
+}
+
+Enum Language {
+  english
+  russian
+  ukraine
+  deutsch
+}
